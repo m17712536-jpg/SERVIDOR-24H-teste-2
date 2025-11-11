@@ -1,0 +1,2 @@
+# SERVIDOR-24H-teste-2
+24/7 MINECRAFT
